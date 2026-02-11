@@ -1,0 +1,33 @@
+{
+    "History": [
+      {"points": 100,"text":"First US president?","options":["Washington","Lincoln","Adams","Jefferson"],"answer":"Washington"},
+      {"points": 200,"text":"Discovered America?","options":["Columbus","Magellan","Polo","Vasco"],"answer":"Columbus"},
+      {"points": 500,"text":"US North vs South war?","options":["Civil War","WW1","Cold War","Revolution"],"answer":"Civil War"}
+    ],
+    "Science": [
+      {"points": 100,"text":"Closest planet to sun?","options":["Mercury","Venus","Earth","Mars"],"answer":"Mercury"},
+      {"points": 200,"text":"Keeps us grounded?","options":["Gravity","Magnetism","Friction","Force"],"answer":"Gravity"},
+      {"points": 500,"text":"Negative particle?","options":["Electron","Proton","Neutron","Photon"],"answer":"Electron"}
+    ],
+    "Sports": [
+      {"points": 100,"text":"How many players in football?","options":["9","10","11","12"],"answer":"11"},
+      {"points": 200,"text":"Olympics held every?","options":["2","3","4","5"],"answer":"4"},
+      {"points": 500,"text":"Most goals World Cup?","options":["Müller","Pelé","Ronaldo","Messi"],"answer":"Müller"}
+    ],
+    "Geography": [
+      {"points":100,"text":"Capital of France?","options":["Paris","Rome","Berlin","Madrid"],"answer":"Paris"},
+      {"points":200,"text":"Longest river?","options":["Nile","Amazon","Yangtze","Mississippi"],"answer":"Nile"},
+      {"points":500,"text":"Largest desert?","options":["Sahara","Gobi","Kalahari","Arabian"],"answer":"Sahara"}
+    ],
+    "Math": [
+      {"points":100,"text":"2+2?","options":["3","4","5","6"],"answer":"4"},
+      {"points":200,"text":"Square root of 16?","options":["2","3","4","5"],"answer":"4"},
+      {"points":500,"text":"Factorial of 5?","options":["60","100","120","150"],"answer":"120"}
+    ],
+    "Movies": [
+      {"points":100,"text":"Joker actor?","options":["Phoenix","Depp","Smith","Clooney"],"answer":"Phoenix"},
+      {"points":200,"text":"Titanic director?","options":["Cameron","Spielberg","Nolan","Scott"],"answer":"Cameron"},
+      {"points":500,"text":"Lord of Rings author?","options":["Tolkien","Rowling","Martin","Lewis"],"answer":"Tolkien"}
+    ]
+  }
+  
